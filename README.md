@@ -181,7 +181,7 @@ mern-video-sharing-platform/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/mern-video-sharing-platform.git
+git clone https://github.com/ajinkya029/mern-video-sharing-platform.git
 
 cd mern-video-sharing-platform
 ```
